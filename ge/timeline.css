@@ -1,0 +1,134 @@
+body {
+  background-color: rgb(247, 239, 222);
+}
+
+section.timeline-slide {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 24px 24px 32px;
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 20px;
+  margin-right: 50px;
+}
+
+section.timeline-slide > h2 {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.25rem);
+  line-height: 1.1;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  width: 100%;
+  max-width: 1500px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  margin: clamp(100px, 18vh, 180px) auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline::before {
+  position: absolute;
+  top: 33px;
+  left: calc(calc(100% / 12) - 20px);
+  width: 0;
+  height: 15px;
+  background: #6782ff;
+  content: "";
+  transition: width 450ms ease;
+  border-radius: 50px;
+}
+
+.timeline:has(> .timeline-event:nth-child(1).visible)::before {
+  width: 40px;
+}
+
+.timeline:has(> .timeline-event:nth-child(2).visible)::before {
+  width: calc(calc(100% / 6) + 40px);
+}
+
+.timeline:has(> .timeline-event:nth-child(3).visible)::before {
+  width: calc(calc(2 * calc(100% / 6)) + 40px);
+}
+
+.timeline:has(> .timeline-event:nth-child(4).visible)::before {
+  width: calc(calc(3 * calc(100% / 6)) + 40px);
+}
+
+.timeline:has(> .timeline-event:nth-child(5).visible)::before {
+  width: calc(calc(4 * calc(100% / 6)) + 40px);
+}
+
+.timeline:has(> .timeline-event:nth-child(6).visible)::before {
+  width: calc(calc(5 * calc(100% / 6)) + 40px);
+}
+
+.timeline-event {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.timeline-event::before {
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  width: 13px;
+  height: 13px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #c0392b;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.timeline-event time {
+  display: block;
+  min-height: 48px;
+  color: #355c7d;
+  font-size: clamp(0.75rem, 1.2vw, 1.1rem);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.timeline-event > div {
+  padding-top: 16px;
+}
+
+.timeline-event h2 {
+  margin: 0 0 8px;
+  font-size: clamp(0.9rem, 1.4vw, 1.25rem);
+  line-height: 1.15;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+
+.timeline-event p {
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0 4px;
+  font-size: clamp(0.72rem, 1.05vw, 0.95rem);
+  line-height: 1.25;
+  white-space: normal;
+}
+
+hr {
+  width: 100%;
+  margin: 40px;
+}
+
+br {
+  margin: 40px;
+}

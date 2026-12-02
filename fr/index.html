@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="./perso.css">
+  <link rel="stylesheet" href="/reveal/reveal.css">
+</head>
+<body>
+  <section>
+    <div class="logo-frame fragment" data-fragment-index="0">
+      <img src="logo.png" class="logo">
+    </div>
+    <div class="line fragment" data-fragment-index="0">
+      <p class="fragment fade-up" data-fragment-index="0">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"></path></svg>
+        Partout en france
+        <br>
+        Créé par Prologin
+        <br>
+        Aux collégiennes et lycéennes
+        <br>
+        Réduire les inégalité dans le milleux de la tech
+      </p>
+    </div>
+  </section>
+  <section>
+    <h1 class="fragment fade-up hidden" data-fragment-index="-1">Pourquoi ?</h1>
+    <div class="stats">
+      <div class="fragment graph" data-fragment-index="0">
+        <div class="diagram-content">
+          <div class="diagram fille" data-pourcent="54.1">54,1%</div><div class="diagram garcon" data-pourcent="45.9">45,9%</div>
+        </div>
+        <span class="caption">
+          Proportion de Fille / Garcon en 1ere générale ⋅ DEPP, Ministère de l'Éducation nationale (2026)
+        </span>
+      </div>
+      <div class="fragment graph" data-fragment-index="0">
+        <div class="diagram-content">
+          <div class="diagram fille" data-pourcent="19.3">19,3%</div><div class="diagram garcon" data-pourcent="80.7">80,7%</div>
+        </div>
+        <span class="caption">
+          Proportion de Fille / Garcon en avec spé NSI ⋅ DEPP, Ministère de l'Éducation nationale (2026)
+        </span>
+      </div>
+      <div class="fragment graph" data-fragment-index="0">
+        <div class="diagram-content">
+          <div class="diagram fille" data-pourcent="29.33">29,3%</div><div class="diagram garcon" data-pourcent="70.7">70,7%</div>
+        </div>
+        <span class="caption">
+          Proportion de Femme / Homme dans les formations d'ingénieur ⋅ DEPP, Ministère de l'Éducation nationale (2026)
+        </span>
+      </div>
+      <div class="fragment graph" data-fragment-index="0">
+        <div class="diagram-content">
+          <div class="diagram fille" data-pourcent="24">24%</div><div class="diagram garcon" data-pourcent="76">76%</div>
+        </div>
+        <span class="caption">
+          Proportion de Femme / Homme dans le milieu de la tech ⋅ INSEE 2025
+        </span>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h1>Informatique</h1>
+  </section>
+  <script src="/reveal/reveal.js"></script>
+  <script>
+    document.querySelectorAll('[data-pourcent]').forEach(el => {
+      el.style.setProperty('--pc', el.dataset.pourcent + "%");
+    });
+  </script>
+</body>
+</html>
