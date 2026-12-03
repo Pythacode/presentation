@@ -41,7 +41,7 @@ section.timeline-slide > h2 {
   left: calc(calc(100% / 12) - 20px);
   width: 0;
   height: 15px;
-  background: #6782ff;
+  background: #4566ff;
   content: "";
   transition: width 450ms ease;
   border-radius: 50px;
